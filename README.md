@@ -34,3 +34,25 @@ Send the token from login/register as: `Authorization: Bearer <token>`
 ## Example (curl)
     curl -X POST http://localhost:5000/register -H "Content-Type: application/json" \
          -d '{"name":"Priya","email":"priya@example.com","password":"priya123"}'
+
+
+# LearnPath: Online Learning Portal (Frontend)
+
+## Files
+- index.html: course catalog
+- course.html: course details and enrollment (use course.html?id=1)
+- lesson.html: lesson content, tutorial link, Mark complete (use lesson.html?id=1)
+- dashboard.html: My courses with progress
+- login.html and register.html: accounts
+- style.css: all styles
+- script.js: sample data, logic and page rendering
+
+## How to run
+1. Put all files in one folder.
+2. Open index.html in a browser.
+3. Demo login: priya@example.com / priya123
+
+## Notes
+- Accounts and progress are saved in the browser (localStorage).
+- The Flask backend and database from the guidance are not included yet.
+- Replace the "video" links in script.js (NOTES) with your mentor's tutorial links.
